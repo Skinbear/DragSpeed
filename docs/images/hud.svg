@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <style>
+    text { font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif; }
+    .h  { fill: #ffffff; font-size: 17px; font-weight: bold; }
+    .t  { fill: #e6e8ee; font-size: 13px; }
+    .m  { fill: #9aa0ad; font-size: 12px; }
+    .pill { font-size: 15px; font-weight: bold; text-anchor: middle; }
+  </style>
+  <rect width="900" height="260" rx="14" fill="#1e2028"/>
+
+  <!-- ===== left: in context ===== -->
+  <text x="30" y="40" class="h">拖动时，光标旁显示当前速度</text>
+  <g transform="translate(30,58)">
+    <rect width="340" height="176" rx="6" fill="#232323"/>
+    <rect x="0" y="0" width="340" height="30" fill="#2a2a2a"/>
+    <g stroke="#6a6a6a"><line x1="40" y1="22" x2="40" y2="30"/><line x1="100" y1="22" x2="100" y2="30"/><line x1="160" y1="22" x2="160" y2="30"/><line x1="220" y1="22" x2="220" y2="30"/><line x1="280" y1="22" x2="280" y2="30"/></g>
+    <rect x="10" y="44" width="320" height="18" rx="2" fill="#6fa5a0"/>
+    <rect x="10" y="74" width="320" height="18" rx="2" fill="#a58fb8"/>
+    <line x1="118" y1="24" x2="118" y2="176" stroke="#2f8fff" stroke-width="1.6"/>
+    <path d="M111,6 h14 v12 l-7,8 l-7,-8 z" fill="#2f8fff"/>
+    <!-- cursor -->
+    <path d="M104,118 l6,-6 v4 h16 v-4 l6,6 l-6,6 v-4 h-16 v4 z" fill="#ffffff" stroke="#000" stroke-width="1"/>
+    <!-- pill near cursor -->
+    <rect x="140" y="126" width="190" height="34" rx="17" fill="#161920" fill-opacity="0.88" stroke="#38b2ff" stroke-width="1.5"/>
+    <text x="235" y="148" class="pill" fill="#38b2ff" style="font-size:13px">0.45x   慢放 · 光流补帧</text>
+  </g>
+
+  <!-- ===== right: three states ===== -->
+  <text x="410" y="40" class="h">三种颜色</text>
+  <g transform="translate(410,62)">
+    <rect width="262" height="46" rx="23" fill="#161920" fill-opacity="0.88" stroke="#38b2ff" stroke-width="1.6"/>
+    <text x="131" y="29" class="pill" fill="#38b2ff">0.45x   慢放 · 光流补帧</text>
+    <text x="282" y="20" class="t">蓝色：慢放（低于 0.93x）</text>
+    <text x="282" y="38" class="m">时间重映射模式：慢放 · 像素运动</text>
+
+    <rect y="64" width="262" height="46" rx="23" fill="#161920" fill-opacity="0.88" stroke="#48db97" stroke-width="1.6"/>
+    <text x="131" y="93" class="pill" fill="#48db97">1.00x   原速</text>
+    <text x="282" y="84" class="t">绿色：原速（0.93x – 1.07x）</text>
+    <text x="282" y="102" class="m">与原素材速度基本一致</text>
+
+    <rect y="128" width="262" height="46" rx="23" fill="#161920" fill-opacity="0.88" stroke="#ffa834" stroke-width="1.6"/>
+    <text x="131" y="157" class="pill" fill="#ffa834">2.30x   快放 · 动态模糊</text>
+    <text x="282" y="148" class="t">橙色：快放（高于 1.07x）</text>
+    <text x="282" y="166" class="m">快于约 1.35x 的段落会加动态模糊</text>
+  </g>
+</svg>

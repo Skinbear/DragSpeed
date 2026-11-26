@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330">
+  <style>
+    text { font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif; }
+    .p  { fill: #c8c8c8; font-size: 12px; }
+    .v  { fill: #3c9cff; font-size: 12px; }
+    .tab { fill: #e0e0e0; font-size: 12px; }
+    .t  { fill: #e6e8ee; font-size: 13px; }
+    .m  { fill: #9aa0ad; font-size: 12px; }
+    .h  { fill: #ffffff; font-size: 14px; font-weight: bold; }
+  </style>
+  <defs>
+    <g id="sw"><circle r="5" fill="none" stroke="#8a8a8a" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-3" stroke="#8a8a8a" stroke-width="1.2"/><line x1="-2" y1="-7" x2="2" y2="-7" stroke="#8a8a8a" stroke-width="1.2"/></g>
+    <g id="swOn"><circle r="5" fill="#2f8fff" stroke="#2f8fff" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-3" stroke="#ffffff" stroke-width="1.2"/><line x1="-2" y1="-7" x2="2" y2="-7" stroke="#2f8fff" stroke-width="1.2"/></g>
+  </defs>
+  <rect width="960" height="330" rx="14" fill="#1e2028"/>
+
+  <!-- ===== AE panel ===== -->
+  <g transform="translate(24,24)">
+    <rect width="470" height="282" rx="4" fill="#232323" stroke="#3a3a3a"/>
+    <rect width="470" height="28" fill="#1b1b1b"/>
+    <text x="12" y="19" class="tab">效果控件  Ceshi.mp4</text>
+    <text x="452" y="19" class="tab" text-anchor="end">≡</text>
+    <text x="12" y="50" class="p" style="fill:#9a9a9a">Ceshi_DragSpeed · Ceshi.mp4</text>
+    <!-- fx header -->
+    <rect x="0" y="62" width="470" height="28" fill="#2b2b2b"/>
+    <rect x="10" y="70" width="18" height="13" rx="2" fill="none" stroke="#8a8a8a"/>
+    <text x="13" y="81" class="p" style="font-size:10px">fx</text>
+    <text x="36" y="81" class="p">▾</text>
+    <text x="50" y="81" class="p" style="fill:#ffffff;font-weight:bold">DragSpeed 拖动变速</text>
+    <text x="340" y="81" class="v" style="text-decoration:underline">重置</text>
+    <text x="388" y="81" class="v" style="text-decoration:underline">关于...</text>
+
+    <!-- rows -->
+    <use href="#sw" transform="translate(52,111)"/>
+    <text x="66" y="115" class="p">启用拖动变速</text>
+    <rect x="250" y="104" width="13" height="13" rx="2" fill="#2f8fff"/>
+    <path d="M253,110.5 l3,3 l5,-6" fill="none" stroke="#fff" stroke-width="1.8"/>
+    <text x="270" y="115" class="p">启用</text>
+
+    <use href="#swOn" transform="translate(52,145)"/>
+    <text x="66" y="149" class="p">源素材帧</text>
+    <text x="250" y="149" class="v" style="text-decoration:underline">136.42</text>
+
+    <use href="#sw" transform="translate(52,179)"/>
+    <text x="66" y="183" class="p">补帧引擎</text>
+    <rect x="248" y="169" width="206" height="21" rx="3" fill="#1b1b1b" stroke="#4a4a4a"/>
+    <text x="256" y="183" class="p">AI 光流 RIFE v4.6 (GPU)</text>
+    <text x="444" y="183" class="p" text-anchor="end">▾</text>
+
+    <use href="#sw" transform="translate(52,213)"/>
+    <text x="66" y="217" class="p">DIS 光流质量</text>
+    <rect x="248" y="203" width="206" height="21" rx="3" fill="#1b1b1b" stroke="#4a4a4a"/>
+    <text x="256" y="217" class="p">均衡 (推荐)</text>
+    <text x="444" y="217" class="p" text-anchor="end">▾</text>
+
+    <use href="#sw" transform="translate(52,247)"/>
+    <text x="66" y="251" class="p">快放动态模糊</text>
+    <text x="250" y="251" class="v" style="text-decoration:underline">65.0%</text>
+  </g>
+
+  <!-- ===== notes ===== -->
+  <g stroke="#4a4f5c" stroke-dasharray="3 3">
+    <line x1="494" y1="135" x2="520" y2="135"/><line x1="494" y1="169" x2="520" y2="169"/>
+    <line x1="494" y1="203" x2="520" y2="203"/><line x1="494" y1="237" x2="520" y2="237"/><line x1="494" y1="271" x2="520" y2="271"/>
+  </g>
+  <text x="530" y="56" class="h">各参数作用</text>
+  <text x="530" y="139" class="t">关闭后图层原样播放</text>
+  <text x="530" y="173" class="t">变速曲线：每个时间点显示素材第几帧</text>
+  <text x="530" y="190" class="m">插件自动写关键帧；默认 -1 = 尚未变速</text>
+  <text x="530" y="207" class="t">RIFE（GPU，默认）/ 帧融合 / 最近帧 / DIS（CPU）</text>
+  <text x="530" y="241" class="t">只对 DIS 光流（及 RIFE 不可用时的退回）有效</text>
+  <text x="530" y="275" class="t">快于约 1.35x 的段落混合多帧，0% = 关闭</text>
+  <text x="530" y="92" class="m">变速后自动加到图层上；也可从</text>
+  <text x="530" y="110" class="m">「效果 → DragSpeed → DragSpeed 拖动变速」手动添加</text>
+</svg>

@@ -1,0 +1,37 @@
+// Generated into the build folder by CMake (configure_file); paths are filled in there.
+#include <winver.h>
+@DS_RC_PREFIX@
+
+1 24 "@DS_INSTALLER_DIR@/Setup.manifest"
+
+#ifdef DS_SETUP_PAYLOAD
+101 RCDATA "@DS_DIST_DIR@/DragSpeed.aex"
+102 RCDATA "@DS_DIST_DIR@/DragSpeedHook.aex"
+103 RCDATA "@DS_DIST_DIR@/DragSpeedModels/rife-v4.6/flownet.bin"
+104 RCDATA "@DS_DIST_DIR@/DragSpeedModels/rife-v4.6/flownet.param"
+105 RCDATA "@DS_UNINSTALLER_EXE@"
+#endif
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION     @DS_VER_MAJOR@,@DS_VER_MINOR@,@DS_VER_BUG@,0
+ PRODUCTVERSION  @DS_VER_MAJOR@,@DS_VER_MINOR@,@DS_VER_BUG@,0
+ FILEOS          VOS_NT_WINDOWS32
+ FILETYPE        VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName",      "MoonBear"
+      VALUE "FileDescription",  "@DS_FILE_DESC@"
+      VALUE "FileVersion",      "@DS_VER_MAJOR@.@DS_VER_MINOR@.@DS_VER_BUG@"
+      VALUE "ProductName",      "DragSpeed"
+      VALUE "ProductVersion",   "@DS_VER_MAJOR@.@DS_VER_MINOR@.@DS_VER_BUG@"
+      VALUE "LegalCopyright",   "MoonBear"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

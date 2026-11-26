@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470">
+  <style>
+    text { font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif; fill: #1a1a1a; font-size: 13px; }
+    .title { font-size: 12px; }
+    .big { font-size: 20px; font-weight: bold; }
+    .btn { font-size: 13px; text-anchor: middle; }
+    .muted { fill: #555; }
+    .note { fill: #e6e8ee; font-size: 13px; }
+    .noteh { fill: #ffffff; font-size: 14px; font-weight: bold; }
+    .badge { fill: #ffffff; font-size: 12px; font-weight: bold; text-anchor: middle; }
+  </style>
+
+  <rect width="900" height="470" rx="14" fill="#1e2028"/>
+
+  <!-- ===== window ===== -->
+  <g transform="translate(20,20)">
+    <rect width="616" height="430" rx="8" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="1"/>
+    <!-- title bar -->
+    <rect x="10" y="9" width="14" height="14" rx="2" fill="#5a6b7a"/>
+    <text x="34" y="21" class="title">DragSpeed 拖动变速 安装程序</text>
+    <text x="482" y="21" class="title muted">—</text>
+    <rect x="533" y="11" width="10" height="10" fill="none" stroke="#bbb"/>
+    <text x="586" y="22" class="title">✕</text>
+    <!-- client -->
+    <rect x="1" y="32" width="614" height="397" fill="#ffffff"/>
+    <text x="28" y="66" class="big">DragSpeed 拖动变速  v1.0.0</text>
+    <text x="28" y="94">作者：MoonBear</text>
+    <text x="172" y="94">拖动 Playhead 录制变速曲线 · AI 光流补帧 · 无需预合成</text>
+    <text x="28" y="128">安装到这些 After Effects 版本（可多选，适用于 AE 2018 及以上）：</text>
+
+    <!-- list view -->
+    <rect x="28" y="138" width="558" height="146" fill="#ffffff" stroke="#adadad"/>
+    <line x1="238" y1="140" x2="238" y2="160" stroke="#e2e2e2"/>
+    <line x1="306" y1="140" x2="306" y2="160" stroke="#e2e2e2"/>
+    <text x="36" y="155">After Effects 版本</text>
+    <text x="246" y="155">状态</text>
+    <text x="314" y="155">插件位置</text>
+    <!-- row 1 -->
+    <rect x="35" y="167" width="13" height="13" rx="2" fill="#0067c0"/>
+    <path d="M38,173.5 l3,3 l5,-6" fill="none" stroke="#fff" stroke-width="1.8"/>
+    <text x="54" y="179">Adobe After Effects 2026</text>
+    <text x="246" y="179">已安装</text>
+    <text x="314" y="179">C:\Program Files\Adobe\Adobe After…</text>
+    <!-- row 2 -->
+    <rect x="35" y="189" width="13" height="13" rx="2" fill="#0067c0"/>
+    <path d="M38,195.5 l3,3 l5,-6" fill="none" stroke="#fff" stroke-width="1.8"/>
+    <text x="54" y="201">Adobe After Effects 2024</text>
+    <text x="246" y="201">未安装</text>
+    <text x="314" y="201">C:\Program Files\Adobe\Adobe After…</text>
+    <!-- row 3 -->
+    <rect x="35" y="211" width="13" height="13" rx="2" fill="#ffffff" stroke="#6b6b6b"/>
+    <text x="54" y="223">Adobe After Effects 2020</text>
+    <text x="246" y="223">未安装</text>
+    <text x="314" y="223">C:\Program Files\Adobe\Adobe After…</text>
+
+    <!-- add location -->
+    <rect x="28" y="294" width="128" height="28" rx="4" fill="#fdfdfd" stroke="#c9c9c9"/>
+    <text x="92" y="313" class="btn">添加其他位置...</text>
+    <text x="28" y="346" class="muted">已勾选 2 个位置，其中 1 个已安装（点“安装”会覆盖更新）。</text>
+
+    <!-- bottom buttons -->
+    <rect x="28" y="376" width="98" height="30" rx="4" fill="#fdfdfd" stroke="#c9c9c9"/>
+    <text x="77" y="396" class="btn">卸载所选</text>
+    <rect x="392" y="376" width="94" height="30" rx="4" fill="#fdfdfd" stroke="#0067c0" stroke-width="1.5"/>
+    <text x="439" y="396" class="btn">安装</text>
+    <rect x="494" y="376" width="92" height="30" rx="4" fill="#fdfdfd" stroke="#c9c9c9"/>
+    <text x="540" y="396" class="btn">取消</text>
+
+    <!-- badges -->
+    <g>
+      <circle cx="22" cy="173" r="11" fill="#ff7a1a"/><text x="22" y="177" class="badge">1</text>
+      <circle cx="166" cy="308" r="11" fill="#ff7a1a"/><text x="166" y="312" class="badge">2</text>
+      <circle cx="439" cy="366" r="11" fill="#ff7a1a"/><text x="439" y="370" class="badge">3</text>
+      <circle cx="77" cy="366" r="11" fill="#ff7a1a"/><text x="77" y="370" class="badge">4</text>
+    </g>
+  </g>
+
+  <!-- ===== notes ===== -->
+  <g transform="translate(660,60)">
+    <circle cx="11" cy="-4" r="11" fill="#ff7a1a"/><text x="11" y="0" class="badge">1</text>
+    <text x="30" y="0" class="noteh">勾选要安装的 AE 版本</text>
+    <text x="30" y="22" class="note">自动列出本机所有 AE，</text>
+    <text x="30" y="40" class="note">可多选；「已安装」= 覆盖更新</text>
+
+    <circle cx="11" cy="86" r="11" fill="#ff7a1a"/><text x="11" y="90" class="badge">2</text>
+    <text x="30" y="90" class="noteh">没列出来？</text>
+    <text x="30" y="112" class="note">点「添加其他位置...」，</text>
+    <text x="30" y="130" class="note">选择 AE 的 Plug-ins 文件夹</text>
+
+    <circle cx="11" cy="176" r="11" fill="#ff7a1a"/><text x="11" y="180" class="badge">3</text>
+    <text x="30" y="180" class="noteh">点「安装」</text>
+    <text x="30" y="202" class="note">需要时弹出管理员授权，</text>
+    <text x="30" y="220" class="note">点「是」；完成后重启 AE</text>
+
+    <circle cx="11" cy="266" r="11" fill="#ff7a1a"/><text x="11" y="270" class="badge">4</text>
+    <text x="30" y="270" class="noteh">卸载</text>
+    <text x="30" y="292" class="note">勾选版本后点「卸载所选」</text>
+
+    <text x="0" y="350" class="note" fill="#ffa834" style="fill:#ffa834">⚠ 安装 / 卸载前请先关闭 AE</text>
+  </g>
+</svg>

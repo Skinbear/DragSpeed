@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+  <style>
+    text { font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif; fill: #1a1a1a; font-size: 13px; }
+    .g { fill: #8a8a8a; }
+    .w { fill: #ffffff; }
+    .h { fill: #ffffff; font-size: 17px; font-weight: bold; }
+  </style>
+  <rect width="820" height="360" rx="14" fill="#1e2028"/>
+  <text x="30" y="40" class="h">动画 → 关键帧辅助 → DragSpeed 拖动变速设置...</text>
+
+  <!-- menu bar -->
+  <g transform="translate(30,58)">
+    <rect width="760" height="28" fill="#f3f3f3"/>
+    <text x="12" y="19">文件(F)</text><text x="72" y="19">编辑(E)</text><text x="132" y="19">合成(C)</text>
+    <text x="192" y="19">图层(L)</text><text x="252" y="19">效果(T)</text>
+    <rect x="306" y="2" width="62" height="24" rx="3" fill="#cfe3f7"/>
+    <text x="312" y="19">动画(A)</text>
+    <text x="374" y="19">视图(V)</text><text x="434" y="19">窗口</text><text x="480" y="19">帮助(H)</text>
+
+    <!-- dropdown -->
+    <rect x="306" y="28" width="230" height="200" rx="4" fill="#f9f9f9" stroke="#c4c4c4"/>
+    <text x="324" y="52">保存动画预设...</text>
+    <text x="324" y="78">将动画预设应用于...</text>
+    <text x="324" y="104" class="g">⋯</text>
+    <text x="324" y="130">添加关键帧</text>
+    <text x="324" y="156">关键帧插值...</text>
+    <rect x="310" y="168" width="222" height="26" rx="3" fill="#cfe3f7"/>
+    <text x="324" y="186">关键帧辅助</text>
+    <text x="520" y="186" text-anchor="end">›</text>
+    <text x="324" y="214" class="g">⋯</text>
+
+    <!-- submenu -->
+    <rect x="538" y="164" width="222" height="104" rx="4" fill="#f9f9f9" stroke="#c4c4c4"/>
+    <text x="556" y="188" class="g">⋯（AE 自带的命令）</text>
+    <text x="556" y="214">缓动</text>
+    <line x1="546" y1="226" x2="752" y2="226" stroke="#dcdcdc"/>
+    <rect x="542" y="232" width="214" height="28" rx="3" fill="#0067c0"/>
+    <text x="556" y="251" class="w">DragSpeed 拖动变速设置...</text>
+  </g>
+  <text x="30" y="344" fill="#9aa0ad" style="fill:#9aa0ad;font-size:12px">英文系统的 AE 中为 Animation → Keyframe Assistant → DragSpeed Settings...（菜单项在子菜单最底部）</text>
+</svg>

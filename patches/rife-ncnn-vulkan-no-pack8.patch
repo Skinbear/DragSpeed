@@ -1,0 +1,13 @@
+diff --git a/src/warp.cpp b/src/warp.cpp
+index 13d20f6..4167e75 100644
+--- a/src/warp.cpp
++++ b/src/warp.cpp
+@@ -59,7 +59,7 @@ int Warp::create_pipeline(const Option& opt)
+     }
+ 
+     // pack8
+-    if (opt.use_shader_pack8)
++    if (false) // DragSpeed patch: ncnn >= 2025 removed Option::use_shader_pack8 (no pack8 on GPU)
+     {
+         static std::vector<uint32_t> spirv;
+         static ncnn::Mutex lock;

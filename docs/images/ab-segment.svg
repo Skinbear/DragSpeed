@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360">
+  <style>
+    text { font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif; }
+    .h  { fill: #ffffff; font-size: 17px; font-weight: bold; }
+    .t  { fill: #e6e8ee; font-size: 13px; }
+    .m  { fill: #9aa0ad; font-size: 12px; }
+    .r  { fill: #8c8c8c; font-size: 11px; text-anchor: middle; }
+    .in { font-size: 13px; font-weight: bold; text-anchor: middle; }
+    .ab { fill: #ffffff; font-size: 14px; font-weight: bold; text-anchor: middle; }
+  </style>
+  <defs>
+    <linearGradient id="ramp" x1="0" x2="1">
+      <stop offset="0" stop-color="#38b2ff"/><stop offset="0.6" stop-color="#38b2ff"/><stop offset="1" stop-color="#ffa834"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="360" rx="14" fill="#1e2028"/>
+  <text x="30" y="40" class="h">只改 A → B 这一段，其余保持原样</text>
+
+  <!-- ruler: x = 120 + t*55 -->
+  <g transform="translate(0,62)">
+    <rect x="120" y="0" width="760" height="26" fill="#2a2a2a"/>
+    <g stroke="#6a6a6a">
+      <line x1="120" y1="18" x2="120" y2="26"/><line x1="230" y1="18" x2="230" y2="26"/><line x1="340" y1="18" x2="340" y2="26"/>
+      <line x1="450" y1="18" x2="450" y2="26"/><line x1="560" y1="18" x2="560" y2="26"/><line x1="670" y1="18" x2="670" y2="26"/>
+      <line x1="780" y1="18" x2="780" y2="26"/>
+    </g>
+    <text x="120" y="14" class="r">0s</text><text x="230" y="14" class="r">2s</text><text x="340" y="14" class="r">4s</text>
+    <text x="450" y="14" class="r">6s</text><text x="560" y="14" class="r">8s</text><text x="670" y="14" class="r">10s</text>
+    <text x="780" y="14" class="r">12s</text>
+  </g>
+
+  <!-- before -->
+  <text x="30" y="132" class="t">拖动前</text>
+  <rect x="120" y="114" width="550" height="28" rx="3" fill="#6fa5a0"/>
+  <text x="535" y="133" class="in" fill="#10302c">Ceshi.mp4（原速，10 秒）</text>
+  <line x1="285" y1="100" x2="285" y2="152" stroke="#ffffff" stroke-dasharray="4 3"/>
+  <line x1="395" y1="100" x2="395" y2="152" stroke="#ffffff" stroke-dasharray="4 3"/>
+  <circle cx="285" cy="100" r="11" fill="#ff7a1a"/><text x="285" y="105" class="ab">A</text>
+  <circle cx="395" cy="100" r="11" fill="#ff7a1a"/><text x="395" y="105" class="ab">B</text>
+  <path d="M290,160 Q340,176 390,160" fill="none" stroke="#ffa834" stroke-width="2"/>
+  <text x="340" y="186" class="m" text-anchor="middle" style="fill:#ffa834">从 A 慢慢拖到 B</text>
+
+  <!-- after -->
+  <text x="30" y="242" class="t">松手后</text>
+  <rect x="120" y="224" width="165" height="28" rx="3" fill="#6fa5a0" opacity="0.55"/>
+  <rect x="285" y="224" width="275" height="28" fill="url(#ramp)"/>
+  <rect x="560" y="224" width="110" height="28" fill="#48db97"/>
+  <rect x="670" y="224" width="165" height="28" rx="3" fill="#48db97" opacity="0.35" stroke="#48db97" stroke-dasharray="5 3"/>
+  <text x="202" y="243" class="in" fill="#e6e8ee">原样不动</text>
+  <text x="422" y="243" class="in" fill="#0d1a26">A → B 按手速变速</text>
+  <text x="615" y="243" class="in" fill="#06261a">原速接续</text>
+  <text x="752" y="243" class="in" fill="#cdeedd">延长部分</text>
+  <g fill="#ffffff" stroke="#1e2028" stroke-width="1.5">
+    <path d="M285,258 l6,6 l-6,6 l-6,-6 z"/><path d="M420,258 l6,6 l-6,6 l-6,-6 z"/><path d="M560,258 l6,6 l-6,6 l-6,-6 z"/>
+  </g>
+  <line x1="670" y1="210" x2="670" y2="262" stroke="#ffffff" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="670" y="206" class="m" text-anchor="middle">原出点</text>
+  <line x1="835" y1="210" x2="835" y2="262" stroke="#48db97" stroke-width="1.5"/>
+  <text x="835" y="206" class="m" text-anchor="middle" style="fill:#48db97">新出点</text>
+
+  <!-- legend -->
+  <g transform="translate(120,300)">
+    <text x="0" y="0" class="t">• A 之前：内容和关键帧都不动</text>
+    <text x="0" y="24" class="t">• A → B：慢放会变长、快放会变短，按你拖动的节奏</text>
+    <text x="420" y="0" class="t">• B 之后：剩下的素材按原速接着播放</text>
+    <text x="420" y="24" class="t">• 慢放变长时自动延长图层出点（设置里可关闭）</text>
+  </g>
+</svg>

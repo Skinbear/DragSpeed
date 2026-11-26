@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380">
+  <style>
+    text { font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif; }
+    .t  { fill: #e6e8ee; font-size: 15px; }
+    .m  { fill: #9aa0ad; font-size: 12px; }
+    .h  { fill: #ffffff; font-size: 18px; font-weight: bold; }
+    .lb { font-size: 13px; font-weight: bold; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9aa0ad"/>
+    </marker>
+    <marker id="arrW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="380" rx="14" fill="#1e2028"/>
+
+  <!-- ===== Left: drag trace ===== -->
+  <text x="30" y="40" class="h">① 拖动 Playhead（录下你的手速）</text>
+  <rect x="30" y="56" width="420" height="292" rx="10" fill="#262933"/>
+  <!-- axes -->
+  <line x1="70" y1="300" x2="430" y2="300" stroke="#5a5f6c" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="70" y1="300" x2="70" y2="76" stroke="#5a5f6c" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="430" y="324" class="m" text-anchor="end">拖动的真实时间 →</text>
+  <text x="58" y="190" class="m" text-anchor="middle" transform="rotate(-90 58 190)">Playhead 位置（素材时间）</text>
+  <!-- grid -->
+  <g stroke="#323642" stroke-width="1">
+    <line x1="70" y1="250" x2="420" y2="250"/><line x1="70" y1="200" x2="420" y2="200"/>
+    <line x1="70" y1="150" x2="420" y2="150"/><line x1="70" y1="100" x2="420" y2="100"/>
+  </g>
+  <!-- segments -->
+  <polyline points="72,296 160,270" fill="none" stroke="#38b2ff" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="160,270 220,140" fill="none" stroke="#ffa834" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="220,140 275,140" fill="none" stroke="#7a7f8c" stroke-width="3" stroke-dasharray="5 5"/>
+  <polyline points="275,140 330,190" fill="none" stroke="#ff6b8b" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="330,190 410,110" fill="none" stroke="#48db97" stroke-width="4" stroke-linecap="round"/>
+  <!-- labels -->
+  <text x="96" y="266" class="lb" fill="#38b2ff">拖得慢</text>
+  <text x="140" y="190" class="lb" fill="#ffa834">拖得快</text>
+  <text x="248" y="128" class="lb" fill="#9aa0ad" text-anchor="middle">停住</text>
+  <text x="300" y="216" class="lb" fill="#ff6b8b" text-anchor="middle">往回拖</text>
+  <text x="392" y="168" class="lb" fill="#48db97" text-anchor="middle">正常拖</text>
+  <circle cx="72" cy="296" r="5" fill="#ffffff"/>
+  <text x="78" y="318" class="m" fill="#ffffff">A 按下</text>
+  <circle cx="410" cy="110" r="5" fill="#ffffff"/>
+  <text x="404" y="96" class="m" text-anchor="end">B 松手</text>
+
+  <!-- ===== Middle arrow ===== -->
+  <line x1="462" y1="202" x2="500" y2="202" stroke="#ffffff" stroke-width="3" marker-end="url(#arrW)"/>
+  <text x="482" y="186" class="m" text-anchor="middle">松手</text>
+
+  <!-- ===== Right: result ===== -->
+  <text x="510" y="40" class="h">② 自动写成变速关键帧</text>
+  <rect x="510" y="56" width="420" height="292" rx="10" fill="#262933"/>
+
+  <text x="530" y="88" class="t">图层（A → B 这一段）</text>
+  <!-- layer bar segments -->
+  <rect x="530" y="102" width="150" height="34" rx="4" fill="#38b2ff" opacity="0.85"/>
+  <rect x="680" y="102" width="50" height="34" fill="#ffa834" opacity="0.9"/>
+  <rect x="730" y="102" width="70" height="34" fill="#ff6b8b" opacity="0.85"/>
+  <rect x="800" y="102" width="110" height="34" rx="4" fill="#48db97" opacity="0.85"/>
+  <text x="605" y="124" class="lb" fill="#0d1a26" text-anchor="middle">慢放 0.3x</text>
+  <text x="705" y="124" class="lb" fill="#2a1a00" text-anchor="middle">快放</text>
+  <text x="765" y="124" class="lb" fill="#2a0a12" text-anchor="middle">倒放</text>
+  <text x="855" y="124" class="lb" fill="#06261a" text-anchor="middle">原速 1.0x</text>
+  <!-- keyframes -->
+  <g fill="#ffffff" stroke="#1e2028" stroke-width="1.5">
+    <path d="M530,152 l7,7 l-7,7 l-7,-7 z"/><path d="M680,152 l7,7 l-7,7 l-7,-7 z"/>
+    <path d="M730,152 l7,7 l-7,7 l-7,-7 z"/><path d="M800,152 l7,7 l-7,7 l-7,-7 z"/>
+    <path d="M910,152 l7,7 l-7,7 l-7,-7 z"/>
+  </g>
+  <text x="530" y="190" class="m">◆ 关键帧写在「源素材帧」参数上，整次操作一步撤销（Ctrl+Z）</text>
+
+  <!-- notes -->
+  <g transform="translate(530,214)">
+    <circle cx="6" cy="-4" r="4" fill="#9aa0ad"/>
+    <text x="18" y="0" class="t" font-size="13px">停住不动的时间会被去掉，不会定格</text>
+    <circle cx="6" cy="22" r="4" fill="#9aa0ad"/>
+    <text x="18" y="26" class="t" font-size="13px">手抖的细小来回会被过滤，明显往回拖才倒放</text>
+    <circle cx="6" cy="48" r="4" fill="#9aa0ad"/>
+    <text x="18" y="52" class="t" font-size="13px">慢放缺的帧由 AI 光流（RIFE）补出</text>
+    <circle cx="6" cy="74" r="4" fill="#9aa0ad"/>
+    <text x="18" y="78" class="t" font-size="13px">快放自动加动态模糊</text>
+    <circle cx="6" cy="100" r="4" fill="#9aa0ad"/>
+    <text x="18" y="104" class="t" font-size="13px">不需要预合成</text>
+  </g>
+</svg>

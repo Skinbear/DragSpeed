@@ -1,0 +1,19 @@
+build/
+dist/
+*.rr
+*.rrc
+*.res
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+__pycache__/
+Video/
+third_party/*.log
+third_party/ncnn-install/
+# Third-party sources are not part of this repository (see README "第三方依赖")
+third_party/AfterEffectsSDK/
+third_party/ncnn/
+third_party/rife-ncnn-vulkan/
